@@ -1,0 +1,11 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "742792664") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/742792664/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "436500200 MOLEX 2PIN FEMAIL") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/436500200 MOLEX 2PIN FEMAIL/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "293D225X9025A2TE3") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/293D225X9025A2TE3/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "STPS30H100DJF-TR") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/STPS30H100DJF-TR/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "436500300 MOLEX 3pin") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/436500300 3pin/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "IR2101STRPBF") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/IR2101STRPBF/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "CSD18533Q5AT") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/CSD18533Q5AT/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "CSD18543Q3AT") (type "KiCad") (uri "${KIPRJMOD}/lib_Kikac/CSD18543Q3AT/KiCADv6/footprints.pretty") (options "") (descr ""))
+)
